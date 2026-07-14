@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geo K Augustine – DevOps Engineer</title>
+  <meta name="description" content="Portfolio & Career Page of Geo K Augustine, a passionate DevOps Engineer specializing in cloud infrastructure, CI/CD, and containerization." />
+  <meta name="keywords" content="DevOps Engineer, Cloud, Kubernetes, Docker, CI/CD, AWS, Terraform, Geo Augustine" />
+  <meta property="og:title" content="Geo K Augustine – DevOps Engineer" />
+  <meta property="og:description" content="Portfolio & Career Page of Geo K Augustine" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== LOADER ===== -->
+  <div id="page-loader" class="page-loader">
+    <div class="loader-inner">
+      <div class="loader-logo">GKA</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-text">Initializing Portfolio...</p>
+    </div>
+  </div>
+
+  <!-- ===== CURSOR ===== -->
+  <div id="cursor-dot" class="cursor-dot"></div>
+  <div id="cursor-ring" class="cursor-ring"></div>
+
+  <!-- ===== NAV ===== -->
+  <nav id="navbar" class="navbar">
+    <a href="#hero" class="nav-logo">GKA<span class="logo-dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+      <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
+      <li><a href="#experience" class="nav-link" id="nav-experience">Experience</a></li>
+      <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+      <li><a href="#certifications" class="nav-link" id="nav-certifications">Certifications</a></li>
+      <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+        <span class="theme-icon sun-icon">☀️</span>
+        <span class="theme-icon moon-icon">🌙</span>
+      </button>
+      <a href="Geo_Devops_Eng.pdf" download class="btn btn-outline btn-sm">Download CV</a>
+    </div>
+    <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Nav Drawer -->
+  <div id="mobile-nav" class="mobile-nav">
+    <ul>
+      <li><a href="#about" class="mobile-nav-link">About</a></li>
+      <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+      <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+      <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+      <li><a href="#certifications" class="mobile-nav-link">Certifications</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+    </ul>
+    <a href="Geo_Devops_Eng.pdf" download class="btn btn-primary">Download CV</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orbs">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-text" data-animate="fade-up">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for new opportunities
+        </div>
+        <h1 class="hero-title">
+          <span class="hero-greeting">Hello, I'm</span>
+          <span class="hero-name gradient-text">Geo K Augustine</span>
+        </h1>
+        <div class="hero-role-wrapper">
+          <span class="role-prefix">I'm a </span>
+          <span class="role-typed" id="typed-role"></span>
+          <span class="role-cursor">|</span>
+        </div>
+        <p class="hero-desc">
+          DevOps Engineer with 1+ year of experience managing large-scale production infrastructure across 600+ servers, specializing in cloud platforms (AWS), Kubernetes orchestration, and CI/CD automation.
+        </p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn-primary btn-lg" id="hero-contact-btn">
+            <span>Get In Touch</span>
+            <span class="btn-arrow">→</span>
+          </a>
+          <a href="#projects" class="btn btn-ghost btn-lg" id="hero-projects-btn">View My Work</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number" data-count="600">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Servers Managed</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="200">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Apps Deployed</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="30">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Tickets Resolved Daily</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-photo-wrapper" data-animate="fade-left">
+        <div class="photo-frame">
+          <div class="photo-glow"></div>
+          <img src="WhatsApp Image 2025-08-20 at 22.50.49_4a67a7de.jpg" alt="Geo K Augustine" class="hero-photo" id="hero-photo" />
+          <div class="photo-badge-1">
+            <span>☁️</span> Cloud
+          </div>
+          <div class="photo-badge-2">
+            <span>🐳</span> Docker
+          </div>
+          <div class="photo-badge-3">
+            <span>⚙️</span> DevOps
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">01 / About Me</span>
+        <h2 class="section-title">Who <span class="gradient-text">Am I?</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-col" data-animate="fade-right">
+          <div class="about-img-frame">
+            <img src="WhatsApp Image 2025-08-20 at 22.50.49_4a67a7de.jpg" alt="Geo K Augustine" />
+            <div class="about-img-overlay"></div>
+          </div>
+          <div class="about-socials">
+            <a href="https://linkedin.com/in/geoaugustine" target="_blank" class="social-btn" id="linkedin-btn" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/geoaugustine" target="_blank" class="social-btn" id="github-btn" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+        <div class="about-text-col" data-animate="fade-left">
+          <p class="about-lead">A results-driven <strong>DevOps Engineer</strong> based in Kannur, Kerala, with hands-on experience managing large-scale production infrastructure across <strong>600+ servers</strong> in a 24×7 operations environment.</p>
+          <p class="about-body">I specialize in cloud platforms (AWS), container orchestration (Kubernetes, Docker), infrastructure automation (SaltStack, Ansible), and CI/CD pipeline implementation using Jenkins and GitHub Actions. I thrive on building scalable, automated, and reliable cloud-native systems.</p>
+          <p class="about-body">Currently pursuing my MCA in DevOps and actively contributing to high-availability production environments, resolving 30+ tickets daily and supporting 50+ client teams.</p>
+          <div class="about-info-grid">
+            <div class="info-row">
+              <span class="info-label">📍 Location</span>
+              <span class="info-value">Kannur, Kerala – 670571</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">🎓 Education</span>
+              <span class="info-value">MCA – DevOps, Marian College (MG University)</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">📞 Phone</span>
+              <span class="info-value"><a href="tel:+918301944113" style="color:inherit;text-decoration:none;">+91 8301944113</a></span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">💼 Status</span>
+              <span class="info-value available-badge">Open to Work</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">🌐 Languages</span>
+              <span class="info-value">English, Malayalam</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">02 / Skills</span>
+        <h2 class="section-title">Tech <span class="gradient-text">Stack</span></h2>
+      </div>
+
+      <div class="skills-categories">
+        <!-- Cloud Platforms -->
+        <div class="skill-category" data-animate="fade-up" data-delay="0">
+          <div class="category-header">
+            <span class="category-icon">☁️</span>
+            <h3>Cloud Platforms</h3>
+          </div>
+          <div class="skill-chips">
+            <div class="skill-chip" data-level="88"><span>AWS (EC2, S3, RDS)</span><div class="chip-bar"><div class="chip-fill" style="--pct:88%"></div></div></div>
+            <div class="skill-chip" data-level="72"><span>Azure</span><div class="chip-bar"><div class="chip-fill" style="--pct:72%"></div></div></div>
+            <div class="skill-chip" data-level="78"><span>DigitalOcean</span><div class="chip-bar"><div class="chip-fill" style="--pct:78%"></div></div></div>
+            <div class="skill-chip" data-level="75"><span>Hetzner</span><div class="chip-bar"><div class="chip-fill" style="--pct:75%"></div></div></div>
+          </div>
+        </div>
+
+        <!-- Containerization -->
+        <div class="skill-category" data-animate="fade-up" data-delay="100">
+          <div class="category-header">
+            <span class="category-icon">🐳</span>
+            <h3>Containerization & Orchestration</h3>
+          </div>
+          <div class="skill-chips">
+            <div class="skill-chip" data-level="90"><span>Docker</span><div class="chip-bar"><div class="chip-fill" style="--pct:90%"></div></div></div>
+            <div class="skill-chip" data-level="85"><span>Kubernetes</span><div class="chip-bar"><div class="chip-fill" style="--pct:85%"></div></div></div>
+          </div>
+        </div>
+
+        <!-- CI/CD & Version Control -->
+        <div class="skill-category" data-animate="fade-up" data-delay="200">
+          <div class="category-header">
+            <span class="category-icon">🔄</span>
+            <h3>CI/CD & Version Control</h3>
+          </div>
+          <div class="skill-chips">
+            <div class="skill-chip" data-level="88"><span>GitHub Actions</span><div class="chip-bar"><div class="chip-fill" style="--pct:88%"></div></div></div>
+            <div class="skill-chip" data-level="82"><span>Jenkins</span><div class="chip-bar"><div class="chip-fill" style="--pct:82%"></div></div></div>
+            <div class="skill-chip" data-level="90"><span>Git</span><div class="chip-bar"><div class="chip-fill" style="--pct:90%"></div></div></div>
+            <div class="skill-chip" data-level="78"><span>ArgoCD</span><div class="chip-bar"><div class="chip-fill" style="--pct:78%"></div></div></div>
+          </div>
+        </div>
+
+        <!-- Infrastructure Automation -->
+        <div class="skill-category" data-animate="fade-up" data-delay="300">
+          <div class="category-header">
+            <span class="category-icon">⚙️</span>
+            <h3>Infrastructure Automation</h3>
+          </div>
+          <div class="skill-chips">
+            <div class="skill-chip" data-level="90"><span>SaltStack</span><div class="chip-bar"><div class="chip-fill" style="--pct:90%"></div></div></div>
+            <div class="skill-chip" data-level="82"><span>Ansible</span><div class="chip-bar"><div class="chip-fill" style="--pct:82%"></div></div></div>
+          </div>
+        </div>
+
+        <!-- Monitoring & Logging -->
+        <div class="skill-category" data-animate="fade-up" data-delay="400">
+          <div class="category-header">
+            <span class="category-icon">📊</span>
+            <h3>Monitoring & Logging</h3>
+          </div>
+          <div class="skill-chips">
+            <div class="skill-chip" data-level="88"><span>Zabbix</span><div class="chip-bar"><div class="chip-fill" style="--pct:88%"></div></div></div>
+          </div>
+        </div>
+
+        <!-- OS, Web Servers & Scripting -->
+        <div class="skill-category" data-animate="fade-up" data-delay="500">
+          <div class="category-header">
+            <span class="category-icon">💻</span>
+            <h3>OS, Web Servers & Scripting</h3>
+          </div>
+          <div class="skill-chips">
+            <div class="skill-chip" data-level="90"><span>Linux</span><div class="chip-bar"><div class="chip-fill" style="--pct:90%"></div></div></div>
+            <div class="skill-chip" data-level="82"><span>Nginx</span><div class="chip-bar"><div class="chip-fill" style="--pct:82%"></div></div></div>
+            <div class="skill-chip" data-level="78"><span>Apache</span><div class="chip-bar"><div class="chip-fill" style="--pct:78%"></div></div></div>
+            <div class="skill-chip" data-level="85"><span>Bash</span><div class="chip-bar"><div class="chip-fill" style="--pct:85%"></div></div></div>
+            <div class="skill-chip" data-level="80"><span>Python</span><div class="chip-bar"><div class="chip-fill" style="--pct:80%"></div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech Icons Marquee -->
+      <div class="tech-marquee-wrapper" data-animate="fade-up">
+        <div class="tech-marquee">
+          <div class="tech-marquee-track">
+            <span class="tech-tag">☁️ AWS</span>
+            <span class="tech-tag">🐳 Docker</span>
+            <span class="tech-tag">⚓ Kubernetes</span>
+            <span class="tech-tag">🚀 GitHub Actions</span>
+            <span class="tech-tag">🧂 SaltStack</span>
+            <span class="tech-tag">🔧 Ansible</span>
+            <span class="tech-tag">📓 Jenkins</span>
+            <span class="tech-tag">🔍 Zabbix</span>
+            <span class="tech-tag">🐍 Python</span>
+            <span class="tech-tag">🖥 Bash</span>
+            <span class="tech-tag">🔀 ArgoCD</span>
+            <span class="tech-tag">🌐 Nginx</span>
+            <span class="tech-tag">☁️ AWS</span>
+            <span class="tech-tag">🐳 Docker</span>
+            <span class="tech-tag">⚓ Kubernetes</span>
+            <span class="tech-tag">🚀 GitHub Actions</span>
+            <span class="tech-tag">🧂 SaltStack</span>
+            <span class="tech-tag">🔧 Ansible</span>
+            <span class="tech-tag">📓 Jenkins</span>
+            <span class="tech-tag">🔍 Zabbix</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">03 / Experience</span>
+        <h2 class="section-title">Work <span class="gradient-text">History</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item" data-animate="fade-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="job-date">April 2025 – Present</span>
+              <span class="job-type">Full-time</span>
+            </div>
+            <h3 class="job-title">DevOps Engineer</h3>
+            <p class="job-company">Nucore Software Solutions</p>
+            <ul class="job-points">
+              <li>Supported and maintained high-availability infrastructure in a 24×7 production environment, working in rotational shifts to ensure uninterrupted service operations.</li>
+              <li>Automated large-scale server management using <strong>SaltStack</strong>, enabling configuration updates and issue resolution across <strong>600+ servers</strong> simultaneously, significantly improving operational efficiency.</li>
+              <li>Orchestrated <strong>15+ containerized applications</strong> using Kubernetes, managing pods, services, and deployments across production environments.</li>
+              <li>Managed deployment and infrastructure support for <strong>200+ applications</strong> across cloud and on-premise environments, including server provisioning, networking, and system optimization.</li>
+              <li>Monitored <strong>600+ servers</strong> using Zabbix and log analysis tools, identifying and resolving performance issues before impacting production.</li>
+              <li>Conducted troubleshooting sessions with <strong>50+ clients</strong> and internal teams, improving average resolution time by <strong>30%</strong>.</li>
+              <li>Resolved <strong>30+ support tickets daily</strong>, efficiently prioritizing and addressing infrastructure and application issues.</li>
+            </ul>
+            <div class="job-tags">
+              <span>Kubernetes</span><span>SaltStack</span><span>AWS</span><span>Zabbix</span><span>Jenkins</span><span>GitHub Actions</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-animate="fade-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="job-date">Nov 2024 – March 2025</span>
+              <span class="job-type">Internship</span>
+            </div>
+            <h3 class="job-title">Front End Developer Intern</h3>
+            <p class="job-company">Square Bracket</p>
+            <ul class="job-points">
+              <li>Developed and maintained <strong>7+ WordPress projects</strong> within 2 months, delivering responsive and user-friendly interfaces using React, HTML, and CSS.</li>
+              <li>Built new web projects and enhanced existing ones by implementing clean UI designs, ensuring cross-device compatibility and improved user experience across all platforms.</li>
+              <li>Conducted onboarding knowledge-sharing sessions for new joiners covering WordPress development workflows, site hosting, and deployment best practices.</li>
+            </ul>
+            <div class="job-tags">
+              <span>React</span><span>WordPress</span><span>HTML</span><span>CSS</span><span>Deployment</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">04 / Projects</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card featured" data-animate="fade-up" data-delay="0">
+          <div class="project-card-inner">
+            <div class="project-header">
+              <span class="project-icon">🏥</span>
+              <div class="project-links">
+                <a href="#" class="project-link-btn" id="proj1-github" aria-label="GitHub">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="18"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-name">Unarvu – Virtual Rehabilitation Application</h3>
+            <p class="project-desc">Engineered a full-stack virtual rehabilitation application using Django and Python, with a responsive front-end in HTML and CSS. Provisioned and hosted the application on AWS (EC2, RDS, S3), and automated build and deployment workflows using a GitHub Actions CI/CD pipeline.</p>
+            <div class="project-tags">
+              <span>Python</span><span>Django</span><span>AWS EC2</span><span>AWS RDS</span><span>AWS S3</span><span>GitHub Actions</span><span>Docker</span><span>Gunicorn</span><span>Nginx</span>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+        <div class="project-card featured" data-animate="fade-up" data-delay="100">
+          <div class="project-card-inner">
+            <div class="project-header">
+              <span class="project-icon">🎬</span>
+              <div class="project-links">
+                <a href="#" class="project-link-btn" id="proj2-github" aria-label="GitHub">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="18"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-name">Stars – Virtual Movie Audition Website</h3>
+            <p class="project-desc">Architected a virtual movie audition platform using Django and Python, enabling streamlined online audition management and submission workflows. Launched on AWS EC2 for scalable, reliable cloud infrastructure. Streamlined release cycles using a GitHub Actions CI/CD pipeline to automate build, testing, and deployment processes.</p>
+            <div class="project-tags">
+              <span>Python</span><span>Django</span><span>AWS EC2</span><span>Docker</span><span>Gunicorn</span><span>Nginx</span><span>GitHub Actions</span>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS ===== -->
+  <section id="certifications" class="section certs-section">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">05 / Certifications</span>
+        <h2 class="section-title">Credentials & <span class="gradient-text">Achievements</span></h2>
+      </div>
+      <div class="certs-grid">
+
+        <div class="cert-card" data-animate="zoom-in" data-delay="0">
+          <div class="cert-badge">🎓</div>
+          <div class="cert-info">
+            <h3 class="cert-name">MCA – DevOps</h3>
+            <p class="cert-issuer">Marian College Kuttikkanam Autonomous · MG University</p>
+            <span class="cert-year">2023 – 2025</span>
+          </div>
+          <div class="cert-ribbon">Degree</div>
+        </div>
+
+        <div class="cert-card" data-animate="zoom-in" data-delay="100">
+          <div class="cert-badge">🎓</div>
+          <div class="cert-info">
+            <h3 class="cert-name">B.Com – Computer Applications</h3>
+            <p class="cert-issuer">Marymatha College Alakode · Kannur University</p>
+            <span class="cert-year">2019 – 2022</span>
+          </div>
+          <div class="cert-ribbon">Degree</div>
+        </div>
+
+        <div class="cert-card" data-animate="zoom-in" data-delay="200">
+          <div class="cert-badge">🔴</div>
+          <div class="cert-info">
+            <h3 class="cert-name">Red Hat Certified System Administrator (RHCSA)</h3>
+            <p class="cert-issuer">Red Hat · Skills: Linux Admin, System Mgmt, Storage, Security</p>
+            <span class="cert-year">2025</span>
+          </div>
+          <div class="cert-ribbon">Certified</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">06 / Contact</span>
+        <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+        <p class="section-subtitle">I'm always open to discussing new projects, collaborations, or just a friendly chat about DevOps.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info" data-animate="fade-right">
+          <div class="contact-card">
+            <div class="contact-icon">📧</div>
+            <div>
+              <p class="contact-label">Email</p>
+              <a href="mailto:geokaugustine@hotmail.com" class="contact-value" id="email-link">geokaugustine@hotmail.com</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">📞</div>
+            <div>
+              <p class="contact-label">Phone</p>
+              <a href="tel:+918301944113" class="contact-value" id="phone-link">+91 8301944113</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">📍</div>
+            <div>
+              <p class="contact-label">Location</p>
+              <p class="contact-value">Kannur, Kerala – 670571</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">💼</div>
+            <div>
+              <p class="contact-label">LinkedIn</p>
+              <a href="https://linkedin.com/in/geokaugustine" target="_blank" class="contact-value" id="linkedin-link">linkedin.com/in/geokaugustine</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" data-animate="fade-left">
+          <div class="form-group">
+            <label for="contact-name">Your Name</label>
+            <input type="text" id="contact-name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="contact-email">Email Address</label>
+            <input type="email" id="contact-email" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="contact-subject">Subject</label>
+            <input type="text" id="contact-subject" name="subject" placeholder="Project Collaboration" />
+          </div>
+          <div class="form-group">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="contact-submit-btn">
+            <span>Send Message</span>
+            <span class="btn-arrow">→</span>
+          </button>
+          <p class="form-success" id="form-success">✅ Message sent! I'll get back to you soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-copy">© 2025 <span class="gradient-text">Geo K Augustine</span>. Crafted with ❤️ in Kerala, India.</p>
+        <div class="footer-links">
+          <a href="#hero" class="footer-link">Top</a>
+          <a href="Geo_Devops_Eng.pdf" download class="footer-link">Resume</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
